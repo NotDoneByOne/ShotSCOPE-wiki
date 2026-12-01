@@ -7,6 +7,7 @@ modified: 2026-10-20
 ---
 The "Releases" section publishes the history of ShotSCOPE development: key milestones, announcements of new products, and mobile app versions. Notes are sorted from newest to oldest.
 
+- [[en/ShotSCOPE/Releases/SPM-v2.2.0|SPM v2.2.0]] — new look, tablets, search in records, and reminders.
 - [[en/ShotSCOPE/Releases/SPM-v2.1.0|SPM v2.1.0]] — 16 new disciplines with rank standards, the knowledge base in the app, English language.
 - [[en/ShotSCOPE/Releases/SPM-v2.0.0|SPM v2.0.0]] — events made of sessions, target analysis, PDF report.
 - [[en/ShotSCOPE/Releases/SPM v1.0.0|SPM v1.0.0]] — relaunch under the SPM brand, a free app.
