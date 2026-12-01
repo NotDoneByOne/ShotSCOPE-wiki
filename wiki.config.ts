@@ -21,7 +21,7 @@ const config: WikiConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: { name: "Unbounded", weights: [600], includeItalic: false },
+        header: { name: "IBM Plex Sans", weights: [600], includeItalic: false },
         body: { name: "Onest", weights: [400, 500, 600, 700], includeItalic: false },
         code: { name: "JetBrains Mono", weights: [400, 500], includeItalic: false },
       },
