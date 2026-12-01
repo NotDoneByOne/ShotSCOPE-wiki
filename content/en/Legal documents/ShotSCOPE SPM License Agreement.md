@@ -2,7 +2,7 @@
 title: "ShotSCOPE SPM License Agreement"
 description: "User agreement for the ShotSCOPE SPM mobile application: license, liability, personal data"
 date: 2026-08-16
-modified: 2026-08-16
+modified: 2026-12-01
 tags:
   - shotscope
   - spm
@@ -23,13 +23,13 @@ translationKey: eula-spm
 
 ## for the mobile application "ShotSCOPE SPM"
 
-**Last updated: [16.08.2026]**
+**Edition of 01.12.2026**
 
 ### 1. General provisions and definitions
 
 **1.1.** This User Agreement (hereinafter the "Agreement") is a contract between:
 
-- **Rights holder (Licensor):** Andrey Vladimirovich Nikitsev (contact email: notdonebyone@internet.ru)
+- **Rights holder (Licensor):** Andrey Vladimirovich Nikitsev (contact email: [notdonebyone@internet.ru](mailto:notdonebyone@internet.ru))
 - **User:** An individual who has installed and uses the Application on their device
 
 **1.2.** By fully and unconditionally accepting the terms of this Agreement, the User enters into an adhesion contract (public offer) with the Rights holder in accordance with Articles 437 and 438 of the Civil Code of the Russian Federation (the "Civil Code")
@@ -57,6 +57,8 @@ translationKey: eula-spm
 - At the Rights holder's initiative, in the event of the User's breach of the terms of the Agreement
 - Upon the Rights holder's discontinuation of support and operation of the Application
 
+If neither party has declared termination of the license before the end of the term, the license is extended for the same term; the number of extensions is not limited.
+
 **2.4. Royalty-free license.** The license to use the Application is granted to the User on a royalty-free basis. The Rights holder does not charge the User any license fee for granting the rights specified in clause 2.1 of this Agreement.
 
 ### 3. Limitation of liability
@@ -73,57 +75,13 @@ translationKey: eula-spm
 - Actions taken by the User using the Application
 - Inability to use the Application for reasons beyond the Rights holder's control
 
-### 4. Processing of personal data
+### 4. Personal data
 
-**4.1. Personal data operator.** The operator of personal data who processes the User's personal data is the Rights holder (Licensor) **Andrey Vladimirovich Nikitsev**.
+**4.1.** The operator of the User's personal data is the Rights holder. Personal data is processed in accordance with the Personal Data Processing Policy published at: [wiki.shotscope.ru/en/Legal-documents/Personal-Data-Processing-Policy](https://wiki.shotscope.ru/en/Legal-documents/Personal-Data-Processing-Policy) (hereinafter the "Policy"). The scope of data, purposes, legal grounds, retention periods, the list of persons to whom data is transferred, and the User's rights are set out in the Policy.
 
-**4.2. Scope of data.** In the course of using the Application, the following User data may be processed:
+**4.2.** The User's personal data is processed on the basis of the User's consent to the processing of personal data (clause 1, part 1, Article 6 of Federal Law No. 152-FZ of 27.07.2006 "On Personal Data"), which is executed as a separate document, does not form part of this Agreement and may be withdrawn at any time.
 
-- **Personal data:** full name, gender, date of birth, email
-- **Technical device data:** model, operating system version, unique device identifiers, IP address
-- **Usage data:** statistics on the use of Application features, data on crashes and errors (logs)
-
-**4.3. Methods of processing personal data.** The User hereby consents to the Operator performing the following actions with their personal data in accordance with Article 3 of Federal Law No. 152-FZ "On Personal Data":
-
-- **Collection** — obtaining personal data from the User when using the Application
-- **Recording** — fixing personal data on tangible media
-- **Systematization** — arranging data to facilitate working with it
-- **Accumulation** — storing and accumulating data in information systems
-- **Storage** — ensuring the safety of data for the term of the Agreement
-- **Clarification (updating, changing)** — making changes to keep data up to date
-- **Retrieval** — using previously stored data
-- **Use** — applying personal data to achieve the purposes of processing
-- **Transfer (dissemination, provision, access)** — disclosing data to third parties in the cases provided for in section 4.6
-- **Depersonalization** — actions as a result of which it is impossible, without using additional information, to determine whether data belongs to a specific person
-- **Blocking** — temporary suspension of data processing
-- **Deletion** — destruction of data in the information system
-- **Destruction** — actions as a result of which it becomes impossible to restore the content of the data
-
-**4.4. Purposes of processing.** Data is processed for the following purposes:
-
-- Performance of this Agreement: ensuring the operability and functionality of the Application
-- Providing technical support to the User
-- Analyzing and improving the operation of the Application, and developing new features
-
-**4.5. Legal grounds for processing.** Data is processed on the following legal grounds (Article 6 of Federal Law No. 152-FZ "On Personal Data"):
-
-- Conclusion and performance of this Agreement
-- The User's consent, expressed by conduct (starting to use the Application)
-
-**4.6. Transfer of data to third parties.** The Operator undertakes not to transfer the User's personal data to advertising and marketing companies. Data may be transferred to:
-
-- Hosting providers and technical service providers to ensure the operation of the Application
-- Payment systems (if paid features are implemented in the Application)
-- Authorized government bodies upon their request, in the cases and in the manner established by the legislation of the Russian Federation
-
-**4.7. Data retention period.** Data is stored for the period necessary to achieve the purposes of processing. Technical logs (error data) are stored for up to 6 (six) months. Data processed on the basis of consent is stored until the User withdraws such consent
-
-**4.8. User rights.** The User has the right to:
-
-- Request access to, correction of, or deletion of data
-- Withdraw consent to the processing of personal data by sending a corresponding request to the Operator at the email address: notdonebyone@internet.ru
-
-Withdrawal of consent may make it impossible to continue using the Application
+**4.3.** The User sends requests for access to data, its clarification, deletion and withdrawal of consent to the email address [notdonebyone@internet.ru](mailto:notdonebyone@internet.ru). The time limits and procedure for considering requests are established by the Policy.
 
 ### 5. Final provisions
 
@@ -131,12 +89,12 @@ Withdrawal of consent may make it impossible to continue using the Application
 
 **5.2. Termination.** In the event of the User's breach of the terms of the Agreement, the Rights holder may unilaterally block access to the Application's functionality and/or terminate this Agreement
 
-**5.3. Dispute resolution.** All disputes and disagreements arising from this Agreement shall be resolved through negotiation. If agreement cannot be reached, the dispute shall be resolved in the court at the place of state registration of the Rights holder (in accordance with the Civil Procedure Code and the Arbitration Procedure Code of the Russian Federation)
+**5.3. Dispute resolution.** All disputes and disagreements arising from this Agreement shall be resolved through negotiation. If agreement cannot be reached, the dispute shall be resolved in the court at the place of registration of the Rights holder (in accordance with the Civil Procedure Code and the Arbitration Procedure Code of the Russian Federation)
 
 ---
 
 **Contact details of the Rights holder (Personal Data Operator) for inquiries and requests related to the processing of personal data:**
 
-**Email:** notdonebyone@internet.ru
+**Email:** [notdonebyone@internet.ru](mailto:notdonebyone@internet.ru)
 
-**Continued use of the Application constitutes your full and unconditional consent to the terms of this User Agreement.**
+**Further use of the Application constitutes your full and unconditional acceptance of the terms of this User Agreement.**
