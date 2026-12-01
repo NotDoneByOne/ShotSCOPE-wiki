@@ -22,7 +22,7 @@ translationKey: pd-consent-spm
 
 ## of a user of the mobile application "ShotSCOPE SPM"
 
-**Edition of 01.12.2026**
+**Edition of {{publish-date:dd.mm.yyyy}}**
 
 I, a user of the mobile application "ShotSCOPE SPM" (hereinafter the "Application"), acting freely, of my own will and in my own interest, in accordance with Article 9 of Federal Law No. 152-FZ of 27.07.2006 "On Personal Data" (hereinafter the "Law"), give my consent to the processing of my personal data on the following terms.
 

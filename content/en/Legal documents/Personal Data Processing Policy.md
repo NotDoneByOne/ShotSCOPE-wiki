@@ -22,7 +22,7 @@ translationKey: privacy-policy-spm
 
 ## of the mobile application "ShotSCOPE SPM"
 
-**Edition of 01.12.2026**
+**Edition of {{publish-date:dd.mm.yyyy}}**
 
 ### 1. General provisions
 
