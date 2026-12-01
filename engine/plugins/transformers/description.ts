@@ -47,7 +47,7 @@ export const Description: WikiTransformerPlugin<Partial<Options>> = (userOpts) =
 
             // otherwise, use the text content
             const desc = text
-            const sentences = desc.replace(/\s+/g, " ").split(/\.\s/)
+            const sentences = desc.replace(/[ \t\r\n]+/g, " ").split(/\.\s/)
             let finalDesc = ""
             let sentenceIdx = 0
 

@@ -16,6 +16,7 @@
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
     "test": "tsx --test",
+    "check:typography": "tsx engine/cli/check-typography.ts",
     "profile": "0x -D prof ./engine/bootstrap-cli.mjs build --concurrency=1"
   },
   "engines": {

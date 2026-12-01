@@ -1,4 +1,5 @@
 import { Translation, CalloutTranslation } from "./locales/definition"
+import { typograph } from "../util/typography"
 import enUs from "./locales/en-US"
 import enGb from "./locales/en-GB"
 import fr from "./locales/fr-FR"
@@ -85,6 +86,26 @@ export const TRANSLATIONS = {
 } as const
 
 export const defaultTranslation = "en-US"
-export const i18n = (locale: ValidLocale): Translation => TRANSLATIONS[locale ?? defaultTranslation]
+const typographed = new WeakMap<object, Translation>()
+
+const typographAll = (value: unknown): unknown => {
+  if (typeof value === "string") return typograph(value)
+  if (typeof value === "function") {
+    return (...args: unknown[]) => typographAll(value(...args))
+  }
+  if (Array.isArray(value)) return value.map(typographAll)
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, typographAll(item)]))
+  }
+  return value
+}
+
+export const i18n = (locale: ValidLocale): Translation => {
+  const translation = TRANSLATIONS[locale ?? defaultTranslation]
+  if (!typographed.has(translation)) {
+    typographed.set(translation, typographAll(translation) as Translation)
+  }
+  return typographed.get(translation)!
+}
 export type ValidLocale = keyof typeof TRANSLATIONS
 export type ValidCallout = keyof CalloutTranslation
