@@ -1,8 +1,8 @@
 ---
 title: "Consent to the Processing of Personal Data"
 description: "Consent of a ShotSCOPE SPM mobile application user to the processing of personal data"
-date: 2026-12-01
-modified: 2026-12-01
+date: 2026-12-02
+modified: 2026-12-02
 tags:
   - shotscope
   - spm
@@ -22,7 +22,7 @@ translationKey: pd-consent-spm
 
 ## of a user of the mobile application "ShotSCOPE SPM"
 
-**Edition of {{publish-date:dd.mm.yyyy}}**
+**Edition of 02.12.2026**
 
 I, a user of the mobile application "ShotSCOPE SPM" (hereinafter the "Application"), acting freely, of my own will and in my own interest, in accordance with Article 9 of Federal Law No. 152-FZ of 27.07.2006 "On Personal Data" (hereinafter the "Law"), give my consent to the processing of my personal data on the following terms.
 

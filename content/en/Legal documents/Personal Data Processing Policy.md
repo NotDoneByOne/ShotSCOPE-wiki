@@ -1,8 +1,8 @@
 ---
 title: "Personal Data Processing Policy"
 description: "What personal data the ShotSCOPE SPM mobile application processes, why, how long it is stored and how to exercise your rights"
-date: 2026-12-01
-modified: 2026-12-01
+date: 2026-12-02
+modified: 2026-12-02
 tags:
   - shotscope
   - spm
@@ -22,7 +22,7 @@ translationKey: privacy-policy-spm
 
 ## of the mobile application "ShotSCOPE SPM"
 
-**Edition of {{publish-date:dd.mm.yyyy}}**
+**Edition of 02.12.2026**
 
 ### 1. General provisions
 

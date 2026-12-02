@@ -6,9 +6,10 @@ tags:
   - minor-update
   - free
 description: "A new look for every screen, a tablet layout, search in records, reminders, and statistics based on scored series only."
-modified: 2026-12-01
+modified: 2026-12-02
 lang: en
 translationKey: release-spm-2-2-0
+date: 2026-12-02
 ---
 Every ShotSCOPE screen has a new look, and on tablets and foldables the interface now splits into two panes. Search in records, reminders and the **Category compliance** block are here. Statistics and reports now count only scored series. The update is free, and all your records stay in place.
 
@@ -74,4 +75,4 @@ There's nothing to move by hand: records, weapons and your profile stay in place
 
 The app remains completely free. Support: [bug@shotscope.ru](mailto:bug@shotscope.ru)
 
-*Official website: [shotscope.ru](https://shotscope.ru). Release date: {{publish-date}}. Version: 2.2.0. NotDoneByOne team © 2026. All rights reserved.*
+*Official website: [shotscope.ru](https://shotscope.ru). Release date: 2 December 2026. Version: 2.2.0. NotDoneByOne team © 2026. All rights reserved.*

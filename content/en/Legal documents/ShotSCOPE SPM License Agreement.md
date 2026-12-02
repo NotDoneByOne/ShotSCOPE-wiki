@@ -2,7 +2,7 @@
 title: "ShotSCOPE SPM License Agreement"
 description: "User agreement for the ShotSCOPE SPM mobile application: license, liability, personal data"
 date: 2026-08-16
-modified: 2026-12-01
+modified: 2026-12-02
 tags:
   - shotscope
   - spm
@@ -23,7 +23,7 @@ translationKey: eula-spm
 
 ## for the mobile application "ShotSCOPE SPM"
 
-**Edition of {{publish-date:dd.mm.yyyy}}**
+**Edition of 02.12.2026**
 
 ### 1. General provisions and definitions
 

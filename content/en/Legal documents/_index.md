@@ -7,7 +7,7 @@ aliases:
   - user-agreement
 lang: en
 translationKey: legal-documents
-modified: 2026-12-01
+modified: 2026-12-02
 ---
 
 The legal texts of ShotSCOPE SPM are published in the open: license terms, limitation of liability, and the procedure for processing personal data.

@@ -2,7 +2,7 @@
 title: "Лицензионное соглашение ShotSCOPE SPM"
 description: "Пользовательское соглашение мобильного приложения ShotSCOPE SPM: лицензия, ответственность, персональные данные"
 date: 2026-08-16
-modified: 2026-12-01
+modified: 2026-12-02
 tags:
   - shotscope
   - spm
@@ -20,7 +20,7 @@ translationKey: eula-spm
 
 ## для мобильного приложения «ShotSCOPE SPM»
 
-**Редакция от {{publish-date:dd.mm.yyyy}}**
+**Редакция от 02.12.2026**
 
 ### 1. Общие положения и определения
 

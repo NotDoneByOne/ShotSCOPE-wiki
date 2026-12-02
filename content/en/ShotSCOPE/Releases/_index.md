@@ -3,7 +3,7 @@ title: Releases
 description: "A timeline of ShotSCOPE development: mobile app versions and important changes."
 lang: en
 translationKey: releases
-modified: 2026-10-20
+modified: 2026-12-02
 ---
 The "Releases" section publishes the history of ShotSCOPE development: key milestones, announcements of new products, and mobile app versions. Notes are sorted from newest to oldest.
 
