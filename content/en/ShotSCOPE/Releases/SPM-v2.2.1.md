@@ -49,4 +49,4 @@ Nothing to move by hand: your records, weapons and profile stay in place.
 
 The app remains completely free. Support: [bug@shotscope.ru](mailto:bug@shotscope.ru)
 
-*Official website: [shotscope.ru](https://shotscope.ru). Release date: {{publish-date}}. Version: 2.2.1. NotDoneByOne team © 2026. All rights reserved.*
+*Official website: [shotscope.ru](https://shotscope.ru). Release date: 15 December 2026. Version: 2.2.1. NotDoneByOne team © 2026. All rights reserved.*

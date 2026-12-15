@@ -49,4 +49,4 @@ date: 2026-12-15
 
 Приложение остаётся полностью бесплатным. Техническая поддержка: [bug@shotscope.ru](mailto:bug@shotscope.ru)
 
-*Официальный сайт: [shotscope.ru](https://shotscope.ru). Дата релиза: {{publish-date}}. Версия: 2.2.1. Команда NotDoneByOne © 2026. Все права защищены.*
+*Официальный сайт: [shotscope.ru](https://shotscope.ru). Дата релиза: 15 декабря 2026. Версия: 2.2.1. Команда NotDoneByOne © 2026. Все права защищены.*
